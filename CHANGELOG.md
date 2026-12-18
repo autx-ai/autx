@@ -2,6 +2,27 @@
 
 What changed for customers, by date.
 
+## December 18, 2026
+
+- A full report or free check run from this date on can count more answers as recommended than an earlier run would have, for the same answers.
+- The grade's weights and its A to F bands did not change.
+- The "Method updated" date on the home page moved to this date.
+
+## December 15, 2026
+
+- A full report or free check run from December 15 on can count more answers as recommended than a run before that day would have, for the same answers. The grade's weights and its A to F bands did not change.
+- In the report's list of sites, the copies that some large listing sites keep for other countries and languages now count as one source, under the site's main address. The fix kit treats them as one site too.
+- Fix: in the report, a heading over a quote from an answer to a customer question read "asked about you by name". It now reads "asked a customer question".
+- The [sample report](https://autx.ai/sample-report/) ran on November 1, 2026, and [AUTX's own grade](https://autx.ai/our-grade/) ran on November 9, 2026, before this change. Both keep the figures from those dates.
+
+## December 9, 2026
+
+- A free report offer began. Through January 15, 2027, a visitor who finishes a free check can leave an email address under the result to ask for one of ten free full reports. The offer is for businesses in the United States, and the full report otherwise costs $49. We send the report first, then ask for 15 minutes of honest feedback. We have ten to give, so not every request gets one.
+- Asking is optional. We answer every request by email within 2 business days. The site sends no automatic reply.
+- We use the email address only for that request. We do not add it to a mailing list or sell it. We do not send it to the AI models we ask, or give it to the AI tools we use to run AUTX.
+- The site deletes each request within 30 days, whether or not we choose the business. If we do not choose the business, or the visitor never replies, we delete our emails with them by February 15, 2027.
+- The [privacy policy](https://autx.ai/privacy/#free-report) gained a section on free reports, and the [terms of service](https://autx.ai/terms/) gained a line on them. Two answers on the [questions and answers page](https://autx.ai/faq/) changed to cover the request.
+
 ## November 11, 2026
 
 - The How it works page became shorter. It explains what we ask, which models we ask and what the grade means. We no longer publish the detailed counting rules or the full question lists. The method itself did not change.
